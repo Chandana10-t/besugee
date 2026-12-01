@@ -1,0 +1,6 @@
+{
+  "name": "Besuge",
+  "description": "Campus-first social platform for sharing photos, videos, memories, private direct messages, and 2-3 player word puzzle games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
